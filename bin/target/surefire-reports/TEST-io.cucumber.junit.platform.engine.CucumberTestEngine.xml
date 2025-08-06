@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="io.cucumber.junit.platform.engine.CucumberTestEngine" time="22.823" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Code\CasekaroAutomation\target\test-classes;D:\Code\CasekaroAutomation\target\classes;C:\Users\bramh\.m2\repository\com\microsoft\playwright\playwright\1.44.0\playwright-1.44.0.jar;C:\Users\bramh\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\bramh\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\bramh\.m2\repository\com\microsoft\playwright\driver\1.44.0\driver-1.44.0.jar;C:\Users\bramh\.m2\repository\com\microsoft\playwright\driver-bundle\1.44.0\driver-bundle-1.44.0.jar;C:\Users\bramh\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\bramh\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\bramh\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.0\cucumber-junit-platform-engine-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-core\7.18.0\cucumber-core-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-gherkin\7.18.0\cucumber-gherkin-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.0\cucumber-gherkin-messages-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\testng-xml-formatter\0.1.0\testng-xml-formatter-0.1.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\datatable\7.18.0\datatable-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-plugin\7.18.0\cucumber-plugin-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\docstring\7.18.0\docstring-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\html-formatter\21.3.1\html-formatter-21.3.1.jar;C:\Users\bramh\.m2\repository\io\cucumber\junit-xml-formatter\0.4.0\junit-xml-formatter-0.4.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-suite\1.10.0\junit-platform-suite-1.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.0\junit-platform-suite-api-1.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.0\junit-platform-suite-engine-1.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.0\junit-platform-suite-commons-1.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.0\junit-platform-launcher-1.10.0.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\bramh\AppData\Local\Temp\surefire340896705263456014\surefirebooter6727727894845243786.jar C:\Users\bramh\AppData\Local\Temp\surefire340896705263456014 2025-07-22T21-19-33_104-jvmRun1 surefire13279979994926815328tmp surefire_04513308315247775800tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Code\CasekaroAutomation\target\test-classes;D:\Code\CasekaroAutomation\target\classes;C:\Users\bramh\.m2\repository\com\microsoft\playwright\playwright\1.44.0\playwright-1.44.0.jar;C:\Users\bramh\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\bramh\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\bramh\.m2\repository\com\microsoft\playwright\driver\1.44.0\driver-1.44.0.jar;C:\Users\bramh\.m2\repository\com\microsoft\playwright\driver-bundle\1.44.0\driver-bundle-1.44.0.jar;C:\Users\bramh\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\bramh\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\bramh\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.18.0\cucumber-junit-platform-engine-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-core\7.18.0\cucumber-core-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-gherkin\7.18.0\cucumber-gherkin-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.0\cucumber-gherkin-messages-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\testng-xml-formatter\0.1.0\testng-xml-formatter-0.1.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\datatable\7.18.0\datatable-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\cucumber-plugin\7.18.0\cucumber-plugin-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\docstring\7.18.0\docstring-7.18.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\html-formatter\21.3.1\html-formatter-21.3.1.jar;C:\Users\bramh\.m2\repository\io\cucumber\junit-xml-formatter\0.4.0\junit-xml-formatter-0.4.0.jar;C:\Users\bramh\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-suite\1.10.0\junit-platform-suite-1.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.0\junit-platform-suite-api-1.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.0\junit-platform-suite-engine-1.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.0\junit-platform-suite-commons-1.10.0.jar;C:\Users\bramh\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.0\junit-platform-launcher-1.10.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\bramh"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Code\CasekaroAutomation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\bramh\AppData\Local\Temp\surefire340896705263456014\surefirebooter6727727894845243786.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.7+6-LTS"/>
+    <property name="user.name" value="bramh"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.7+6"/>
+    <property name="localRepository" value="C:\Users\bramh\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\bramh\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.7"/>
+    <property name="user.dir" value="D:\Code\CasekaroAutomation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin;C:\Program Files\Microsoft\jdk-11.0.16.101-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Azure Data Studio\bin;C:\Program Files\Git\cmd;C:\Program Files\Apache Software Foundation\mvn\bin;C:\Users\bramh\Downloads\maven-mvnd-1.0.2-windows-amd64.zip\maven-mvnd-1.0.2-windows-amd64\mvn\bin;C:\Users\bramh\AppData\Local\Microsoft\WindowsApps;C:\Users\bramh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\bramh\.dotnet\tools;C:\Program Files\Azure Data Studio\bin;C:\Users\bramh\Downloads\maven-mvnd-1.0.2-windows-amd64.zip\maven-mvnd-1.0.2-windows-amd64\mvn\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.7+6-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="Verify navigation to Mobile Covers page and search for a brand and model" classname="Website Navigation and Product Search" time="22.687">
+    <system-out><![CDATA[
+Scenario: Verify navigation to Mobile Covers page and search for a brand and model &amp#27;[90m# src/test/resources/features/navigation.feature:8&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mI am on the &amp#27;[0m&amp#27;[32m&amp#27;[1m"https://casekaro.com/"&amp#27;[0m&amp#27;[32m homepage&amp#27;[0m                               &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_am_on_the_homepage(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI click on &amp#27;[0m&amp#27;[32m&amp#27;[1m"Mobile Covers"&amp#27;[0m&amp#27;[32m link&amp#27;[0m                                             &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_click_on_link(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be on the &amp#27;[0m&amp#27;[32m&amp#27;[1m"mobile-back-cover-case"&amp#27;[0m&amp#27;[32m page&amp#27;[0m                            &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_should_be_on_the_page(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI search for &amp#27;[0m&amp#27;[32m&amp#27;[1m"apple"&amp#27;[0m&amp#27;[32m in the product list&amp#27;[0m                                     &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_search_for_in_the_product_list(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should see a brand named &amp#27;[0m&amp#27;[32m&amp#27;[1m"Apple"&amp#27;[0m&amp#27;[32m displayed&amp#27;[0m                                &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_should_see_a_brand_named_displayed(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI click on the &amp#27;[0m&amp#27;[32m&amp#27;[1m"Apple"&amp#27;[0m&amp#27;[32m brand&amp#27;[0m                                                &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_click_on_the_brand(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be on the &amp#27;[0m&amp#27;[32m&amp#27;[1m"iphone"&amp#27;[0m&amp#27;[32m products page&amp#27;[0m                                   &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_should_be_on_the_products_page(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI search for product model &amp#27;[0m&amp#27;[32m&amp#27;[1m"iPhone 16 Pro"&amp#27;[0m                                  &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_search_for_product_model(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI select the product &amp#27;[0m&amp#27;[32m&amp#27;[1m"iPhone 16 Pro"&amp#27;[0m                                         &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_select_the_product(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI should be on the &amp#27;[0m&amp#27;[32m&amp#27;[1m"iphone-16-pro"&amp#27;[0m&amp#27;[32m product details page&amp#27;[0m                     &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_should_be_on_the_product_details_page(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI apply the availability filter &amp#27;[0m&amp#27;[32m&amp#27;[1m"In stock"&amp#27;[0m                                  &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_apply_the_availability_filter(java.lang.String)&amp#27;[0m
+Page 1: Found 29 product blocks
+Navigating to Page 2: https://casekaro.com/collections/iphone-16-pro-back-covers?page=2
+Page 2: Found 29 product blocks
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI fetch product data for &amp#27;[0m&amp#27;[32m&amp#27;[1m2&amp#27;[0m&amp#27;[32m pages&amp#27;[0m                                             &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_fetch_product_data_for_pages(java.lang.Integer)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mI sort the products by discounted price&amp#27;[0m                                      &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_sort_the_products_by_discounted_price()&amp#27;[0m
+
+Total products collected: 48
+Fetched details (sorted by discounted price):
+
+Item 1
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Classic Porsche 911 iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0690-A.jpg?v=1736839142&width=533
+-----------------------------------------------------
+Item 2
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : BMW Stripes Pattern iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0677-A.jpg?v=1727631261&width=533
+-----------------------------------------------------
+Item 3
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Spider Man iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0610-A.jpg?v=1727630965&width=533
+-----------------------------------------------------
+Item 4
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Cartoon Astronaut iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0608-A.jpg?v=1727630955&width=533
+-----------------------------------------------------
+Item 5
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Sticker Bomb iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0438-A.jpg?v=1727545789&width=533
+-----------------------------------------------------
+Item 6
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Chota Naruto iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0606-A.jpg?v=1727630940&width=533
+-----------------------------------------------------
+Item 7
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Deadpool iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0595-A.jpg?v=1727630898&width=533
+-----------------------------------------------------
+Item 8
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Satyamev Jayate Golden iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0580-A.jpg?v=1727630835&width=533
+-----------------------------------------------------
+Item 9
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Itachi Uchiha iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0614-A.jpg?v=1727630983&width=533
+-----------------------------------------------------
+Item 10
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Black Marble Texture iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0061-A.jpg?v=1727545265&width=533
+-----------------------------------------------------
+Item 11
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Geometric Pattern iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0532-A.jpg?v=1727630643&width=533
+-----------------------------------------------------
+Item 12
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : BMW Stripes iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0670-A.jpg?v=1727631233&width=533
+-----------------------------------------------------
+Item 13
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Ew People Catitude iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0682-A.jpg?v=1736839100&width=533
+-----------------------------------------------------
+Item 14
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Lion Art iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0358-A.jpg?v=1727545579&width=533
+-----------------------------------------------------
+Item 15
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Bull Trading Momentum iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0688-A.jpg?v=1736839132&width=533
+-----------------------------------------------------
+Item 16
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Zero Fucks Given iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0434-A.jpg?v=1727545766&width=533
+-----------------------------------------------------
+Item 17
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Funny Cartoon iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0523-A.jpg?v=1727630609&width=533
+-----------------------------------------------------
+Item 18
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Do Shit You Love iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0361-A.jpg?v=1727545599&width=533
+-----------------------------------------------------
+Item 19
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Superman iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0016-A.jpg?v=1727545201&width=533
+-----------------------------------------------------
+Item 20
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Spider iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0594-A.jpg?v=1727630895&width=533
+-----------------------------------------------------
+Item 21
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Heart iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0113-A.jpg?v=1727545289&width=533
+-----------------------------------------------------
+Item 22
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Akatsuki iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0514-A.jpg?v=1727630575&width=533
+-----------------------------------------------------
+Item 23
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Artwork iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0519-A.jpg?v=1727630594&width=533
+-----------------------------------------------------
+Item 24
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Blue Waves iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0506-A.jpg?v=1727630545&width=533
+-----------------------------------------------------
+Item 25
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Naruto Anime iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0609-A.jpg?v=1727630961&width=533
+-----------------------------------------------------
+Item 26
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : White Pink Leaf iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0529-A.jpg?v=1727630632&width=533
+-----------------------------------------------------
+Item 27
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Abstract iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0291-A.jpg?v=1727545454&width=533
+-----------------------------------------------------
+Item 28
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Shri Krishna Silhouette iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0675-A.jpg?v=1727631253&width=533
+-----------------------------------------------------
+Item 29
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Minion Laughing iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0470-A.jpg?v=1727545859&width=533
+-----------------------------------------------------
+Item 30
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Om Namah Shivay iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0498-A.jpg?v=1727630518&width=533
+-----------------------------------------------------
+Item 31
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Joker Cam iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0669-A.jpg?v=1727679347&width=533
+-----------------------------------------------------
+Item 32
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Tri Color Pattern iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0525-A.jpg?v=1727630617&width=533
+-----------------------------------------------------
+Item 33
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Satyamev Jayate Brown Logo iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0503-A.jpg?v=1727630537&width=533
+-----------------------------------------------------
+Item 34
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Dabbing Skeleton Art iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0368-A.jpg?v=1727545614&width=533
+-----------------------------------------------------
+Item 35
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Flowers iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0534-A.jpg?v=1727630650&width=533
+-----------------------------------------------------
+Item 36
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Tom & Jerry iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0452-A.jpg?v=1727545828&width=533
+-----------------------------------------------------
+Item 37
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Wooden Grey Texture iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0041-A.jpg?v=1727545244&width=533
+-----------------------------------------------------
+Item 38
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Naruto Anime iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0617-A.jpg?v=1727630997&width=533
+-----------------------------------------------------
+Item 39
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Goku iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0604-A.jpg?v=1727630932&width=533
+-----------------------------------------------------
+Item 40
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Flowers iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0333-A.jpg?v=1727545503&width=533
+-----------------------------------------------------
+Item 41
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Classic Cafe Racer 99 iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0703-A.jpg?v=1744267316&width=533
+-----------------------------------------------------
+Item 42
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Ocean Beach iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0676-A.jpg?v=1727631257&width=533
+-----------------------------------------------------
+Item 43
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Jerry iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0451-A.jpg?v=1727545824&width=533
+-----------------------------------------------------
+Item 44
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : FRIENDS Character iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0426-A.jpg?v=1727545750&width=533
+-----------------------------------------------------
+Item 45
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Wooden Texture Design iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0159-A.jpg?v=1727545362&width=533
+-----------------------------------------------------
+Item 46
+a. Price after discount: ₹69.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Striped Moto Drift iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/CK-0623-iP16PRO-0712-A.jpg?v=1744267355&width=533
+-----------------------------------------------------
+Item 47
+a. Price after discount: ₹99.00
+b. Actual Price        : ₹499.00
+c. Item Description    : Soft Silicone iPhone 16 Pro Back Cover
+d. Image URL           : //casekaro.com/cdn/shop/files/Soft_Silicone_0007_6740e3a6-3970-408f-99a7-f7f1bbdab380.jpg?v=1746435971&width=533
+-----------------------------------------------------
+Item 48
+a. Price after discount: ₹299.00
+b. Actual Price        : ₹499.00
+c. Item Description    : iPhone 16 Pro Magsafe Back Cover – 2-in-1 Protection and Style
+d. Image URL           : //casekaro.com/cdn/shop/files/2_in_1_premium_iPhone_case_f2da3a34-8106-477f-a45d-e8d178127099.jpg?v=1733223253&width=533
+-----------------------------------------------------
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mI print the product details&amp#27;[0m                                                 &amp#27;[90m# com.casekaro.tests.NavigationSteps.i_print_the_product_details()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mat least one product should be displayed&amp#27;[0m                                    &amp#27;[90m# com.casekaro.tests.NavigationSteps.at_least_one_product_should_be_displayed()&amp#27;[0m
+]]></system-out>
+  </testcase>
+</testsuite>

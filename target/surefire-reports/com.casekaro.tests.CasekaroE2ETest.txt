@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.casekaro.tests.CasekaroE2ETest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 20.758 s <<< FAILURE! - in com.casekaro.tests.CasekaroE2ETest
+com.casekaro.tests.CasekaroE2ETest.testCasekaroProductSearchAndDataExtraction  Time elapsed: 13.898 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: Only one brand should be availabe. ==> expected: <17> but was: <1>
+	at com.casekaro.tests.CasekaroE2ETest.testCasekaroProductSearchAndDataExtraction(CasekaroE2ETest.java:49)
+

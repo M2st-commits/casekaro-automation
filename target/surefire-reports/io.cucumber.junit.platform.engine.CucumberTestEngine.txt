@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Test set: io.cucumber.junit.platform.engine.CucumberTestEngine
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 2.783 s <<< FAILURE! - in io.cucumber.junit.platform.engine.CucumberTestEngine
+Website Navigation and Product Search.Verify navigation to Mobile Covers page and search for a brand and model  Time elapsed: 2.604 s  <<< ERROR!
+com.microsoft.playwright.PlaywrightException: 
+Error {
+  message='net::ERR_CONNECTION_RESET at https://casekaro.com/
+  name='Error
+  stack='Error: net::ERR_CONNECTION_RESET at https://casekaro.com/
+    at FrameSession._navigate (C:\Users\akash\AppData\Local\Temp\playwright-java-3547587976435176921\package\lib\server\chromium\crPage.js:515:35)
+    at async Frame._gotoAction (C:\Users\akash\AppData\Local\Temp\playwright-java-3547587976435176921\package\lib\server\frames.js:534:28)
+}
+Call log:
+- navigating to "https://casekaro.com/", waiting until "load"
+
+Caused by: com.microsoft.playwright.impl.DriverException: 
+Error {
+  message='net::ERR_CONNECTION_RESET at https://casekaro.com/
+  name='Error
+  stack='Error: net::ERR_CONNECTION_RESET at https://casekaro.com/
+    at FrameSession._navigate (C:\Users\akash\AppData\Local\Temp\playwright-java-3547587976435176921\package\lib\server\chromium\crPage.js:515:35)
+    at async Frame._gotoAction (C:\Users\akash\AppData\Local\Temp\playwright-java-3547587976435176921\package\lib\server\frames.js:534:28)
+}
+Call log:
+- navigating to "https://casekaro.com/", waiting until "load"
+
+

@@ -1,0 +1,3 @@
+com\casekaro\tests\CasekaroE2ETest.class
+com\casekaro\tests\CucumberRunner.class
+com\casekaro\tests\NavigationSteps.class
